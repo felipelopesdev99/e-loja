@@ -79,7 +79,7 @@ Este projeto foi desenvolvido para fins educacionais e de portfólio. Não possu
 
 ## 👨‍💻 Autor
 
-Felipe Lopes Loiola
+Felipe Lopes 
 
 GitHub: https://github.com/felipelopesdev99
 
