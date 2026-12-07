@@ -1,16 +1,85 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🛒 E-Loja
 
-Currently, two official plugins are available:
+E-commerce responsivo de produtos tecnológicos, desenvolvido com React, com o objetivo de aplicar conhecimentos de desenvolvimento front-end e criar uma experiência de compra intuitiva.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Demonstração
 
-## React Compiler
+Acesse o projeto online:
+https://e-loja-three.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Tecnologias utilizadas
 
-## Expanding the ESLint configuration
+- React
+- JavaScript (ES6+)
+- Tailwind CSS
+- React Router DOM
+- Vite
+- Lucide React
+- LocalStorage
+- Git e GitHub
+- Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 Funcionalidades
+
+- Catálogo de produtos
+- Pesquisa de produtos por nome
+- Filtro por categoria
+- Ordenação por preço
+- Página de detalhes do produto
+- Adição e remoção de produtos do carrinho
+- Controle de quantidade
+- Cálculo automático do valor total
+- Persistência do carrinho com LocalStorage
+- Layout responsivo para desktop e dispositivos móveis
+
+## 🧠 Aprendizados
+
+Durante o desenvolvimento deste projeto, pratiquei:
+
+- Componentização com React
+- Gerenciamento de estados com useState
+- Utilização do useEffect
+- Comunicação entre componentes através de props
+- Renderização condicional
+- Manipulação de arrays e objetos
+- Navegação com React Router
+- Versionamento de código com Git
+- Deploy de aplicações na Vercel
+
+## 💻 Como executar o projeto
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/felipelopesdev99/e-loja.git
+```
+
+Acesse a pasta do projeto:
+
+```bash
+cd e-loja
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Execute o projeto:
+
+```bash
+npm run dev
+```
+
+## 📋 Sobre o projeto
+
+Este projeto foi desenvolvido para fins educacionais e de portfólio. Não possui integração com back-end ou processamento de pagamentos reais.
+
+## 👨‍💻 Autor
+
+Felipe Lopes Loiola
+
+GitHub: https://github.com/felipelopesdev99
+
